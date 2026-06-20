@@ -1,0 +1,5 @@
+{
+    "C_Cpp.default.compilerPath": "/opt/homebrew/bin/g++-15",
+    "git.ignoreLimitWarning": true,
+    "C_Cpp.errorSquiggles": "disabled"
+}
